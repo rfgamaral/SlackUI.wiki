@@ -25,7 +25,7 @@ Read more below about all the available settings.
 
 ### User Interface
 
- - `ShowOnStartup` - Set to `True` to display the main application window when the application is executed, or `False``to keep it hidden.
+ - `ShowOnStartup` - Set to `True` to display the main application window when the application is executed, or `False` to keep it hidden.
  - `ShowWithSingleClick` - Set to `True` to display the main application window with a single click in the notification icon, or `False` to display only with a double click.
 
 ### Wrapper Form
