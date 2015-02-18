@@ -28,9 +28,9 @@ Read more below about all the available settings.
  - `ShowOnStartup` - Set to `True` to display the main application window when the application is executed, or `False` to keep it hidden.
  - `ShowWithSingleClick` - Set to `True` to display the main application window with a single click in the notification icon, or `False` to display only with a double click.
 
-### Miscellaneous
+### Internal
 
- - `BackgroundRunningBalloon` - Set to `True` to remind the user that the application is running on the background with a balloon tooltip, or `False` to prevent that from happening.
+Any of these settings are only to be used internally to control the application behavior and state. There should be no need to manually modify the `settings.xml` for these.
 
 ### Wrapper Form
 
