@@ -2,6 +2,15 @@
 
 The current SlackUI version is really easy to use and does not yet require a lengthy usage guide. However, a few things might not be so straightforward and this wiki will try to fill that gap for you.
 
+## System Menu
+
+A few "hidden" settings can normally be found under the main window's system menu. The one you access with a right-click over the application icon at the top-left corner of the main window.
+
+Current actions available are:
+
+ - `Reload Team Site` - Forces a full page refresh to the active team site.
+ - `Show DevTools…` - Opens a dialog with Chrome debugging tools.
+
 ## Settings
 
 One thing that's missing from the application is a graphical interface to change application-wide preferences. Unfortunately for now, these will need to be changed by hand.
